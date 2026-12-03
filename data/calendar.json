@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:24:59Z",
+  "generated_at": "2026-12-03T07:15:47Z",
   "window_days": 60,
   "labels": {
     "f1": "F1",
@@ -46,13 +46,13 @@
     },
     "nba": {
       "ok": true,
-      "count": 32,
+      "count": 31,
       "error": null,
       "enabled": true
     },
     "cs2": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "enabled": true
     },
@@ -64,23 +64,6 @@
     }
   },
   "events": [
-    {
-      "id": "nba-21718191",
-      "cat": "nba",
-      "title": "勇士(主) vs Sacramento Kings",
-      "short": "国王",
-      "start": "2026-11-26T03:00:00Z",
-      "end": null,
-      "venue": null,
-      "source": "balldontlie",
-      "rank": 3,
-      "group": "nba-21718191",
-      "groupName": "NBA",
-      "url": null,
-      "dur": 180,
-      "result": "129-110",
-      "win": true
-    },
     {
       "id": "mgp-6ad2859f-51c4-459e-9714-338814e7537f-71f9e968-f903-4055-9f73-065fc0bb0253",
       "cat": "motogp",
@@ -350,20 +333,37 @@
       "groupName": "NBA",
       "url": null,
       "dur": 180,
-      "result": null,
-      "win": null
+      "result": "110-114",
+      "win": false
     },
     {
       "id": "ps-1817143",
       "cat": "cs2",
       "title": "猎鹰 vs 100 Thieves · Singapore 2026 · Stage 3",
       "short": "100T",
-      "start": "2026-12-02T04:00:00Z",
-      "end": null,
+      "start": "2026-12-02T04:08:05Z",
+      "end": "2026-12-02T06:58:46Z",
       "venue": null,
       "source": "pandascore",
       "rank": 3,
       "group": "ps-1817143",
+      "groupName": "Singapore 2026 · Stage 3",
+      "url": null,
+      "dur": 180,
+      "result": "2-1",
+      "win": true
+    },
+    {
+      "id": "ps-1817156",
+      "cat": "cs2",
+      "title": "猎鹰 vs 1WIN · Singapore 2026 · Stage 3",
+      "short": "1WIN",
+      "start": "2026-12-03T09:00:00Z",
+      "end": null,
+      "venue": null,
+      "source": "pandascore",
+      "rank": 3,
+      "group": "ps-1817156",
       "groupName": "Singapore 2026 · Stage 3",
       "url": null,
       "dur": 180,
