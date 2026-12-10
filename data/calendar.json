@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:18:38Z",
+  "generated_at": "2026-12-10T02:59:51Z",
   "window_days": 60,
   "labels": {
     "f1": "F1",
@@ -46,7 +46,7 @@
     },
     "nba": {
       "ok": true,
-      "count": 31,
+      "count": 32,
       "error": null,
       "enabled": true
     },
@@ -670,6 +670,23 @@
       "source": "balldontlie",
       "rank": 3,
       "group": "nba-21718704",
+      "groupName": "NBA",
+      "url": null,
+      "dur": 180,
+      "result": null,
+      "win": null
+    },
+    {
+      "id": "nba-21718723",
+      "cat": "nba",
+      "title": "勇士(客) vs Detroit Pistons",
+      "short": "活塞",
+      "start": "2027-02-07T20:00:00Z",
+      "end": null,
+      "venue": null,
+      "source": "balldontlie",
+      "rank": 3,
+      "group": "nba-21718723",
       "groupName": "NBA",
       "url": null,
       "dur": 180,
