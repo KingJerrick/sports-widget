@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:59:39Z",
+  "generated_at": "2026-12-26T21:48:27Z",
   "window_days": 60,
   "labels": {
     "f1": "F1",
@@ -27,9 +27,9 @@
       "enabled": true
     },
     "motogp": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
+      "error": "HTTPError: HTTP Error 401: Unauthorized",
       "enabled": true
     },
     "football": {
@@ -40,7 +40,7 @@
     },
     "mlb": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null,
       "enabled": true
     },
@@ -671,6 +671,23 @@
       "rank": 3,
       "group": "mlb-868302",
       "groupName": "vs 落基",
+      "url": null,
+      "dur": 240,
+      "result": null,
+      "win": null
+    },
+    {
+      "id": "mlb-868311",
+      "cat": "mlb",
+      "title": "道奇(客) vs Cleveland Guardians",
+      "short": "守护者",
+      "start": "2027-02-24T20:05:00Z",
+      "end": null,
+      "venue": "Goodyear Ballpark",
+      "source": "statsapi",
+      "rank": 3,
+      "group": "mlb-868311",
+      "groupName": "@ 守护者",
       "url": null,
       "dur": 240,
       "result": null,
