@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:49:06Z",
+  "generated_at": "2027-01-01T06:51:24Z",
   "window_days": 60,
   "labels": {
     "f1": "F1",
@@ -40,13 +40,13 @@
     },
     "mlb": {
       "ok": true,
-      "count": 10,
+      "count": 12,
       "error": null,
       "enabled": true
     },
     "nba": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
       "enabled": true
     },
@@ -724,6 +724,57 @@
       "groupName": "@ 落基",
       "url": null,
       "dur": 240,
+      "result": null,
+      "win": null
+    },
+    {
+      "id": "mlb-868271",
+      "cat": "mlb",
+      "title": "道奇(客) vs Kansas City Royals",
+      "short": "皇家",
+      "start": "2027-03-01T20:05:00Z",
+      "end": null,
+      "venue": "Surprise Stadium",
+      "source": "statsapi",
+      "rank": 3,
+      "group": "mlb-868271",
+      "groupName": "@ 皇家",
+      "url": null,
+      "dur": 240,
+      "result": null,
+      "win": null
+    },
+    {
+      "id": "mlb-868269",
+      "cat": "mlb",
+      "title": "道奇(主) vs Seattle Mariners",
+      "short": "水手",
+      "start": "2027-03-01T20:05:00Z",
+      "end": null,
+      "venue": "Camelback Ranch",
+      "source": "statsapi",
+      "rank": 3,
+      "group": "mlb-868269",
+      "groupName": "vs 水手",
+      "url": null,
+      "dur": 240,
+      "result": null,
+      "win": null
+    },
+    {
+      "id": "nba-21718871",
+      "cat": "nba",
+      "title": "勇士(客) vs Houston Rockets",
+      "short": "火箭",
+      "start": "2027-03-02T01:30:00Z",
+      "end": null,
+      "venue": null,
+      "source": "balldontlie",
+      "rank": 3,
+      "group": "nba-21718871",
+      "groupName": "NBA",
+      "url": null,
+      "dur": 180,
       "result": null,
       "win": null
     }
